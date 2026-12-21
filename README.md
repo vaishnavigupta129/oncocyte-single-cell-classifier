@@ -47,4 +47,4 @@ python app.py
 ## Team & Contributors
 
 * Lead / Maintainer: `@vaishnavigupta129`
-* Teammates: `@teammate1`
+* Teammates: `@rishita086`
