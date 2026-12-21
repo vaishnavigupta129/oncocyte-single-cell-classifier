@@ -38,11 +38,11 @@ python app.py
 
 ## Future Changes / Roadmap
 
-* **Multi-Class Subtyping:** Expand beyond binary Normal vs. Malignant screening to distinguish dysplasia grades and specific cell subtypes.
-* **Deep Learning Comparison:** Benchmark the 15-feature Random Forest baseline against CNN / Vision Transformer models while keeping a lightweight CPU fallback.
-* **Calibration & Thresholding:** Add probability calibration, ROC-AUC/PR curves, and configurable sensitivity thresholds for screening triage.
-* **Artifact Hosting:** Move large model binaries or updated datasets to GitHub Releases or Hugging Face Hub if files grow past repo limits.
-* **UI & Reporting Polish:** Add automated PDF/CSV export summaries, slide-level aggregation, and input-validation checks for non-microscopic uploads.
+* **Desktop → Web App:** Full-stack app accessible from any browser.
+* **MySQL Database:** Store patient profiles, history, and past reports.
+* **Patient History Dashboard:** Search by Patient ID or name for longitudinal records.
+* **RAG-Powered Assistant:** Evidence-based Q&A from WHO guidelines and research PDFs.
+* **CNN & Whole-Slide Imaging:** Deep learning replaces Random Forest alongside full-slide scanning.
 
 ## Team & Contributors
 
