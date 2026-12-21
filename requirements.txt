@@ -1,0 +1,16 @@
+# Core CV, image processing & ML
+opencv-python
+scikit-image
+scikit-learn>=1.9.1
+pandas
+numpy
+joblib
+Pillow
+
+# Reporting & optional voice feedback
+fpdf2
+pyttsx3
+
+// For installing all these run this on cmd
+
+pip install -r requirements.txt
